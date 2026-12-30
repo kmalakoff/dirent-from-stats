@@ -1,6 +1,6 @@
 import fs from 'fs';
 import constants from './constants.ts';
-import DirentBase from './DirentBase.ts';
+import DirentBase from './dirent-base.ts';
 
 const kStats = typeof Symbol !== 'undefined' ? Symbol('stats') : 'stats';
 const Base = (fs.Dirent || DirentBase) as unknown as typeof DirentBase;
